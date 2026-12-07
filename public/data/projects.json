@@ -206,7 +206,7 @@
     {
       "id": "lob-matching-engine",
       "name": "Low-Latency LOB Matching Engine",
-      "repo": "https://github.com/ShankhaSuvroMullick/lob-matching-engine",
+      "repo": "",
       "demo": "",
       "description": "High-frequency limit order book matching engine targeting sub-microsecond latency using SIMD-optimized price level traversal and lock-free queue architecture.",
       "positioning": "Sub-microsecond order matching for high-frequency trading infrastructure",
@@ -303,7 +303,7 @@
     {
       "id": "hf-market-making-simulator",
       "name": "High-Frequency Market Making Simulator",
-      "repo": "https://github.com/ShankhaSuvroMullick/hf-market-making-simulator",
+      "repo": "",
       "demo": "",
       "description": "Tick-by-tick market making simulation with dynamic bid-ask spread quoting, inventory-based quote skewing, and stochastic execution model across 5,000 price ticks.",
       "languages": [
